@@ -1,0 +1,141 @@
+[data-tab-content] {
+    display: none;
+}
+
+.tab-content > .active { 
+    display: block;
+}
+
+h1{
+    font-family: 'hunny-bummy', 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 40px;
+    color: #4A235A;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    background-image: url("background.jpg");
+    background-color: rgb(255,227,227);
+    background-blend-mode: lighten;
+    font-family: "hunny-bummy", sans-serif;
+}
+
+.tabs {
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    font-size:30px;
+    font-family: hunny-bummy, 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border-bottom: 1px solid black;
+}
+
+.tab {
+    cursor: pointer;
+    padding: 10px;;
+    border-right: 1px solid #ddd;
+}
+.tab:last-child {
+    border-right: none;
+}
+
+.tab:hover  {
+    /* display: block;
+    filter: drop-shadow(0 0 10px
+    rgb(238, 159, 150));
+    /* ) */
+    background-color: #7f4040;
+}
+
+.tab.active {
+    background-color: #CCC;
+}
+
+
+
+.tab-content {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+#openTeam {
+    background-color: rgb(254, 125, 194);
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: block;
+    font-size: 16px;
+    margin: 20px auto;
+    cursor: pointer;
+    border-radius: 12px;
+}
+
+#openTeam:hover {
+    background-color: #ff66a3;
+}
+
+.team {
+    background-color: rgb(254, 125, 194);
+    opacity: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transition: all 0.5s ease-in-out;
+    z-index: -1;
+
+    display: none;
+    align-items: center
+    justify-content: center;
+}
+
+.team.open {
+    display: flex;
+    opacity: 1;
+    z-index: 999;
+}
+
+.open-inner {
+    background-color: white;
+    border-radius: 7px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    text-align: center;
+    width: 350px;
+    max-height: 80vh;
+    overflow-y: auto;
+    margin: auto;
+}
+
+.open-inner h2 {
+    align-items: center;
+    margin: 0;
+}
+
+.open-inner p {
+    line-height: 24px;
+    margin: 10px 0;
+}
+
+#close {
+    background-color: rgb(254, 125, 194);
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+}
+
+#close:hover {
+    background-color: #ff66a3;
+}
